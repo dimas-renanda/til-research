@@ -19,11 +19,11 @@ This repo is automatically updated with daily learning notes covering DevOps, ba
 ## 📅 Recent Notes
 
 <!-- TIL_LIST_START -->
+- [2026-12-15](./misc/2026-12-15.md) `misc`
 - [2026-12-14](./misc/2026-12-14.md) `misc`
 - [2026-12-13](./misc/2026-12-13.md) `misc`
 - [2026-12-12](./misc/2026-12-12.md) `misc`
 - [2026-12-11](./misc/2026-12-11.md) `misc`
-- [2026-12-10](./misc/2026-12-10.md) `misc`
 <!-- TIL_LIST_END -->
 
 ---
